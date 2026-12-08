@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WaveDrome</string>
+
+    <!-- Navigation Tabs -->
+    <string name="tab_home">Главная</string>
+    <string name="tab_albums">Альбомы</string>
+    <string name="tab_tracks">Треки</string>
+    <string name="tab_artists">Артисты</string>
+    <string name="tab_playlists">Плейлисты</string>
+    <string name="tab_favorites">Избранное</string>
+    <string name="tab_offline">Офлайн</string>
+    <string name="tab_search">Поиск</string>
+
+    <!-- Server Setup -->
+    <string name="server_welcome_title">Подключите ваш сервер</string>
+    <string name="server_welcome_subtitle">Поддержка Navidrome, Subsonic, OpenSubsonic, Gonic и Airsonic</string>
+    <string name="server_name_label">Название сервера</string>
+    <string name="server_name_hint">Например, Домашний Navidrome</string>
+    <string name="server_url_label">Адрес сервера (URL)</string>
+    <string name="server_url_hint">https://music.example.com или http://192.168.1.10:4533</string>
+    <string name="server_username_label">Имя пользователя</string>
+    <string name="server_password_label">Пароль</string>
+    <string name="server_legacy_auth">Legacy-авторизация (для старых серверов)</string>
+    <string name="server_connect_button">Проверить и подключить</string>
+    <string name="server_connecting">Проверка подключения…</string>
+    <string name="server_add_title">Добавить сервер</string>
+    <string name="server_edit_title">Редактировать сервер</string>
+    <string name="server_switch_title">Выбор сервера</string>
+
+    <!-- Showcase / Home -->
+    <string name="home_quick_random">Случайный микс</string>
+    <string name="home_quick_favorites">Избранное</string>
+    <string name="home_quick_offline">Офлайн</string>
+    <string name="home_section_newest">Недавно добавленные</string>
+    <string name="home_section_random">Случайные альбомы</string>
+    <string name="home_section_recent">Недавно слушали</string>
+    <string name="home_section_frequent">Часто слушаете</string>
+    <string name="home_offline_banner_title">Нет связи с сервером</string>
+    <string name="home_offline_banner_subtitle">Вы можете слушать сохраненные треки и альбомы без подключения</string>
+    <string name="home_open_offline">Открыть офлайн</string>
+    <string name="action_refresh">Обновить</string>
+    <string name="action_retry">Повторить</string>
+    <string name="action_play">Слушать</string>
+    <string name="action_shuffle">Перемешать</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="action_save">Сохранить</string>
+    <string name="action_delete">Удалить</string>
+    <string name="action_create">Создать</string>
+
+    <!-- Offline & Rolling Cache -->
+    <string name="offline_title">Офлайн-музыка</string>
+    <string name="offline_download_track">Сохранить офлайн</string>
+    <string name="offline_remove_track">Удалить из офлайна</string>
+    <string name="offline_download_album">Скачать альбом</string>
+    <string name="offline_saved_album">Сохранено офлайн</string>
+    <string name="offline_downloading">Загрузка…</string>
+    <string name="offline_empty_title">Нет сохраненной музыки</string>
+    <string name="offline_empty_hint">Скачивайте отдельные треки и альбомы, чтобы слушать их без подключения к серверу</string>
+    <string name="settings_storage_section">Хранилище и кэш</string>
+    <string name="settings_rolling_cache_title">Кольцевой кэш (Rolling Cache)</string>
+    <string name="settings_rolling_cache_subtitle">Аудио кэшируется при прослушивании; офлайн-музыка исключена для экономии места</string>
+    <string name="settings_rolling_cache_clear">Очистить кэш</string>
+    <string name="settings_offline_storage_title">Офлайн-загрузки</string>
+    <string name="settings_offline_clear_all">Удалить все загрузки</string>
+
+    <!-- Settings & Bottom Bar Customizer -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_nav_title">Нижняя панель навигации</string>
+    <string name="settings_nav_subtitle">Выберите от 2 до 5 вкладок и настройте их порядок</string>
+    <string name="settings_nav_preview">Предпросмотр панели</string>
+    <string name="settings_nav_reset">Сбросить по умолчанию</string>
+    <string name="settings_appearance">Оформление</string>
+    <string name="settings_monet_title">Системные цвета (Monet)</string>
+    <string name="settings_monet_subtitle">Динамическая палитра от обоев смартфона</string>
+    <string name="settings_theme_title">Тема оформления</string>
+    <string name="settings_theme_system">Системная</string>
+    <string name="settings_theme_light">Светлая</string>
+    <string name="settings_theme_dark">Темная</string>
+    <string name="settings_playback">Воспроизведение</string>
+    <string name="settings_bitrate_title">Качество стриминга</string>
+    <string name="settings_scrobble_title">Скробблинг прослушиваний</string>
+    <string name="settings_scrobble_subtitle">Отправлять историю на сервер Subsonic / Navidrome</string>
+    <string name="settings_servers_title">Серверы</string>
+
+    <!-- Player & Queue -->
+    <string name="player_now_playing">Сейчас играет</string>
+    <string name="player_queue_title">Очередь воспроизведения</string>
+    <string name="player_queue_empty">Очередь пуста</string>
+    <string name="player_clear_queue">Очистить</string>
+    <string name="player_play_next">Играть следующим</string>
+    <string name="player_add_to_queue">В конец очереди</string>
+    <string name="player_add_to_playlist">Добавить в плейлист</string>
+
+    <!-- Empty & Error States -->
+    <string name="empty_library_title">Здесь пока пусто</string>
+    <string name="empty_search_hint">Введите название трека, альбома или исполнителя</string>
+    <string name="empty_favorites_hint">Отмечайте любимые треки и альбомы сердечком</string>
+    <string name="error_generic_title">Не удалось загрузить данные</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "WaveDrome",
+  "description": "Минималистичный Android-плеер в стиле Material 3 Expressive с поддержкой Monet для селфхостед-серверов Subsonic и Navidrome.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
